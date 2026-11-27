@@ -1,6 +1,6 @@
-%% Copyright (c) 2015-2020 DigitalKhatt
-%% SPDX-License-Identifier: MIT
-%% See LICENSE in the repository root for the full license text.
+%% Copyright (c) 2015-2020 DigitalKhatt contributors
+%% SPDX-License-Identifier: OFL-1.1
+%% See fonts/OFL.txt for the full license text.
 
 numeric fine,u,linewidth;
 u := 22; %dx;

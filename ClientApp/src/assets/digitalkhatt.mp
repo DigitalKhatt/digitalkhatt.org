@@ -1,3 +1,7 @@
+%% Copyright (c) 2015-2020 DigitalKhatt contributors
+%% SPDX-License-Identifier: OFL-1.1
+%% See fonts/OFL.txt for the full license text.
+
 beginchar(allah,-1,2000,602,-24);
 %%backgroundimage:images/Allah.jpg,-150,-1325.56,1,0,0,1
 %%beginparams
