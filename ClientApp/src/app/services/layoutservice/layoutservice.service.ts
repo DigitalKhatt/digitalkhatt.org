@@ -1,24 +1,11 @@
 /*
- * Copyright (c) 2019-2020 Amine Anane. http: //digitalkhatt/license
- * This file is part of DigitalKhatt.
+ * Copyright (c) 2019-2020 DigitalKhatt
+ * DigitalKhatt contributions are licensed under the MIT License.
+ * See LICENSE in the repository root for the full license text.
  *
- * Some code in this file was inspired from the file qtloader.js of the WebAssembly plugin of the Qt Toolkit 
+ * Some code in this file was inspired from the file qtloader.js of the WebAssembly plugin of the Qt Toolkit
  * However it has been completely changed.
- * 
- * DigitalKhatt is free software: you can redistribute it and/or modify
- * it under the terms of the GNU Affero General Public License as published by
- * the Free Software Foundation, either version 3 of the License, or
- * (at your option) any later version.
-
- * DigitalKhatt is distributed in the hope that it will be useful,
- * but WITHOUT ANY WARRANTY; without even the implied warranty of
- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
- * GNU Affero General Public License for more details.
-
- * You should have received a copy of the GNU Affero General Public License
- * along with DigitalKhatt. If not, see
- * <https: //www.gnu.org/licenses />.
-*/
+ */
 
 import { Injectable, OnDestroy } from "@angular/core";
 

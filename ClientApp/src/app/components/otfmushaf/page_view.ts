@@ -1,7 +1,9 @@
 /*
  * Copyright 2012 Mozilla Foundation (Some code is derived from https://github.com/mozilla/pdf.js/blob/master/web/pdf_page_view.js)
- * Copyright (c) 2019-2020 Amine Anane. http: //digitalkhatt/license  
-*/
+ * Copyright (c) 2019-2020 DigitalKhatt
+ * DigitalKhatt contributions are licensed under the MIT License.
+ * See LICENSE in the repository root for the full license text.
+ */
 import { MushafLayoutType, QuranTextService } from "../../services/qurantext.service";
 import { TajweedService } from "../../services/tajweed.service";
 import { HBFeature, hb as HarfBuzz, HarfBuzzBuffer, HarfBuzzFont, getWidth, harfbuzzFonts } from "./harfbuzz";
